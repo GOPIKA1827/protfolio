@@ -7,9 +7,6 @@ This is my personal portfolio website built to showcase my projects, skills,
 and resume. It highlights my journey as an aspiring AI Developer, Full Stack 
 Developer, and Java Programmer.
 
-## 🔗 Live Demo
-[Add your live link here once deployed]
-
 ## 🛠️ Built With
 - HTML5
 - CSS3
@@ -19,4 +16,4 @@ Developer, and Java Programmer.
 Download it directly from the site or check the `/resume` folder.
 
 ## 📬 Contact
-[Add your email / LinkedIn / GitHub links here]
+[sarathigopika519@gmail.com / LinkedIn /github.com/GOPIKA1827]
